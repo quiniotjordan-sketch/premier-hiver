@@ -6,6 +6,6 @@ Jeu de survie en 3D, pour Windows. Ton avion s'est écrasé sur une île que per
 
 1. Ouvre le fichier téléchargé : le jeu s'installe, avec son icône sur le bureau.
 2. Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Le jeu n'a pas encore de signature payante.
-3. Lance Premier Hiver depuis le bureau. La première fois, il télécharge le jeu (environ 85 Mo). Ensuite, il marche aussi sans Internet et se met à jour tout seul.
+3. Lance Premier Hiver depuis le bureau. La première fois, il télécharge le jeu (environ 90 Mo). Ensuite, il marche aussi sans Internet et se met à jour tout seul.
 
 Le dossier `paquets` contient les fichiers du jeu, que l'application télécharge elle-même.
